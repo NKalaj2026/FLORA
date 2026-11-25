@@ -1,0 +1,36 @@
+jwt:
+  secret: ${JWT_SECRET:ZmxvcmEtbG9jYWwtZGV2ZWxvcG1lbnQta2V5LTIwMjY=}
+  expiration-ms: 3600000
+
+server:
+  port: 4000
+
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@172.16.30.18:1521:pishkhandb
+    username: postomali
+    password: postomali
+    driver-class-name: oracle.jdbc.OracleDriver
+
+  messages:
+      basename: messages
+      encoding : UTF-8
+      fallback-to-system-locale : false
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+
+zarinpal:
+  merchant-id: ${ZARINPAL_MERCHANT_ID:7f3a9b2c-6d41-4e85-9a20-3c7b1d5e8f62}
+  request-url: https://sandbox.zarinpal.com/pg/v4/payment/request.json
+  verify-url: https://sandbox.zarinpal.com/pg/v4/payment/verify.json
+  start-pay-url: https://sandbox.zarinpal.com/pg/StartPay/
+  callback-url: http://localhost:4000/payments/zarinpal/callback
+  currency: IRT
+
+
+
+
+

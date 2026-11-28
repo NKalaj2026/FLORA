@@ -51,3 +51,20 @@ application-secret.properties
 # Temporary files
 *.tmp
 *.bak
+
+# Frontend - Next.js
+/frontend/node_modules/
+/frontend/.next/
+/frontend/out/
+/frontend/coverage/
+/frontend/tsconfig.tsbuildinfo
+
+# Google AI Studio temporary files
+/frontend/.aistudio/
+
+# Uploaded product images and runtime files
+/uploads/
+
+# Environment example files
+!.env.example
+!frontend/.env.example
